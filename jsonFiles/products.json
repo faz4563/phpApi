@@ -1,0 +1,61 @@
+{
+    "products": [
+        {
+            "prod_id": 1,
+            "name": "Wireless Bluetooth Headphones",
+            "description": "High-quality wireless headphones with noise cancellation",
+            "price": 99.99,
+            "category": "Electronics",
+            "brand": "TechSound",
+            "inStock": true,
+            "quantity": 50,
+            "images": [
+                "headphones-1.jpg",
+                "headphones-2.jpg"
+            ],
+            "specifications": {
+                "color": "Black",
+                "weight": "250g",
+                "batteryLife": "20 hours"
+            }
+        },
+        {
+            "prod_id": 2,
+            "name": "Smart Fitness Watch",
+            "description": "Water-resistant fitness tracker with heart rate monitor",
+            "price": 199.99,
+            "category": "Wearables",
+            "brand": "FitTech",
+            "inStock": true,
+            "quantity": 25,
+            "images": [
+                "watch-1.jpg",
+                "watch-2.jpg"
+            ],
+            "specifications": {
+                "color": "Silver",
+                "screenSize": "1.4 inches",
+                "waterResistance": "5ATM"
+            }
+        },
+        {
+            "prod_id": 3,
+            "name": "Gaming Mechanical Keyboard",
+            "description": "RGB backlit mechanical keyboard for gaming",
+            "price": 79.99,
+            "category": "Gaming",
+            "brand": "GameTech",
+            "inStock": false,
+            "quantity": 0,
+            "images": [
+                "keyboard-1.jpg",
+                "keyboard-2.jpg"
+            ],
+            "specifications": {
+                "color": "Black/RGB",
+                "switchType": "Cherry MX Blue",
+                "layout": "Full Size"
+            }
+        }
+    ]
+}

@@ -1,9 +1,10 @@
 [
     {
+        "user_id": "usr_1",
         "name": "fazil",
         "email": "fazil@gmail.com",
         "age": "24",
         "phone": "8428617202",
-        "password": "$2y$10$UyK1DU4LmDn9x6nLVheLaeLsGEop3UPTABzIZKjm1XKa8vGLCD7\/2"
+        "password": "$2y$10$c1CeVoogW2.hV6q\/ds2lNOJIIcxCRyXwRt2.tue0YucuHExMTXdnK"
     }
 ]
